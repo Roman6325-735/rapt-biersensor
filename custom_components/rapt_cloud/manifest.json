@@ -1,0 +1,15 @@
+{
+  "domain": "rapt_cloud",
+  "name": "RAPT Cloud (BierSensor)",
+  "codeowners": [
+    "@Roman6325-735"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/Roman6325-735/rapt-biersensor",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Roman6325-735/rapt-biersensor/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

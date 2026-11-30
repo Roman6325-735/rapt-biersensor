@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RAPT Cloud",
+        "description": "E-Mail des RAPT-Kontos und ein API-Secret (app.rapt.io -> Account -> API Secrets). Nicht das normale Passwort.",
+        "data": {"email": "E-Mail", "api_secret": "API-Secret"}
+      }
+    },
+    "error": {
+      "invalid_auth": "Anmeldung abgelehnt. E-Mail und API-Secret pruefen (nicht das normale Passwort).",
+      "cannot_connect": "RAPT ist nicht erreichbar. Spaeter nochmals versuchen.",
+      "no_pills": "In diesem Konto ist keine RAPT Pill registriert."
+    },
+    "abort": {"already_configured": "Dieses Konto ist schon eingerichtet."}
+  }
+}
